@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="328" viewBox="0 0 1000 328" role="img" aria-label="Animated terminal showing a FinTech queue worker">
+<defs><linearGradient id="tb" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0B2547"/><stop offset="1" stop-color="#0E2D57"/></linearGradient><clipPath id="c0"><rect x="40" y="94" width="900" height="26" class="l0"/></clipPath><clipPath id="c1"><rect x="40" y="122" width="900" height="26" class="l1"/></clipPath><clipPath id="c2"><rect x="40" y="150" width="900" height="26" class="l2"/></clipPath><clipPath id="c3"><rect x="40" y="178" width="900" height="26" class="l3"/></clipPath><clipPath id="c4"><rect x="40" y="206" width="900" height="26" class="l4"/></clipPath><clipPath id="c5"><rect x="40" y="234" width="900" height="26" class="l5"/></clipPath><clipPath id="c6"><rect x="40" y="262" width="900" height="26" class="l6"/></clipPath></defs>
+<style>
+text{font-family:'SF Mono',Menlo,Consolas,'Liberation Mono','Courier New',monospace}
+@keyframes t0{0%,4.0%{width:0}9.0%,92%{width:900px}100%{width:0}}.l0{animation:t0 14s steps(24,end) infinite}
+@keyframes t1{0%,14.5%{width:0}19.5%,92%{width:900px}100%{width:0}}.l1{animation:t1 14s steps(24,end) infinite}
+@keyframes t2{0%,25.0%{width:0}30.0%,92%{width:900px}100%{width:0}}.l2{animation:t2 14s steps(24,end) infinite}
+@keyframes t3{0%,35.5%{width:0}40.5%,92%{width:900px}100%{width:0}}.l3{animation:t3 14s steps(24,end) infinite}
+@keyframes t4{0%,46.0%{width:0}51.0%,92%{width:900px}100%{width:0}}.l4{animation:t4 14s steps(24,end) infinite}
+@keyframes t5{0%,56.5%{width:0}61.5%,92%{width:900px}100%{width:0}}.l5{animation:t5 14s steps(24,end) infinite}
+@keyframes t6{0%,67.0%{width:0}72.0%,92%{width:900px}100%{width:0}}.l6{animation:t6 14s steps(24,end) infinite}
+
+.cur{animation:cu 1s steps(1) infinite}
+@keyframes cu{0%,49%{opacity:1}50%,100%{opacity:0}}
+</style>
+<rect width="1000" height="328" rx="16" fill="#050C1B"/>
+<path d="M0 16a16 16 0 0 1 16-16h968a16 16 0 0 1 16 16v38H0z" fill="url(#tb)"/>
+<circle cx="28" cy="28" r="7" fill="#FF5F57"/><circle cx="52" cy="28" r="7" fill="#FEBC2E"/><circle cx="76" cy="28" r="7" fill="#28C840"/>
+<text x="500" y="33" text-anchor="middle" font-size="14" fill="#9FB3CF">fintech-worker · loan-pipeline</text>
+<g clip-path="url(#c0)"><text x="46" y="112" font-size="16" font-weight="700" fill="#5EEAD4">$</text><text x="72" y="112" font-size="16" fill="#E6F1FF" font-weight="500">php artisan queue:work --queue=kyc,bank-data,enach,payments</text></g><g clip-path="url(#c1)"><text x="46" y="140" font-size="16" font-weight="700" fill="#22C55E">✓</text><text x="72" y="140" font-size="16" fill="#D5E4F7" font-weight="600">KYC verified</text><text x="332" y="140" font-size="15" fill="#7F96B8">Aadhaar · PAN · DigiLocker · Face Match</text></g><g clip-path="url(#c2)"><text x="46" y="168" font-size="16" font-weight="700" fill="#22C55E">✓</text><text x="72" y="168" font-size="16" fill="#D5E4F7" font-weight="600">Bank data fetched</text><text x="332" y="168" font-size="15" fill="#7F96B8">Account Aggregator · Bank Statement Analyzer</text></g><g clip-path="url(#c3)"><text x="46" y="196" font-size="16" font-weight="700" fill="#22C55E">✓</text><text x="72" y="196" font-size="16" fill="#D5E4F7" font-weight="600">Identity checks pass</text><text x="332" y="196" font-size="15" fill="#7F96B8">Penny Drop · Fraud Detection</text></g><g clip-path="url(#c4)"><text x="46" y="224" font-size="16" font-weight="700" fill="#22C55E">✓</text><text x="72" y="224" font-size="16" fill="#D5E4F7" font-weight="600">Mandate registered</text><text x="332" y="224" font-size="15" fill="#7F96B8">eNACH · ICICI · AU Small Finance Bank</text></g><g clip-path="url(#c5)"><text x="46" y="252" font-size="16" font-weight="700" fill="#22C55E">✓</text><text x="72" y="252" font-size="16" fill="#D5E4F7" font-weight="600">Collection posted</text><text x="332" y="252" font-size="15" fill="#7F96B8">Paytm Checkout · Payment Links · webhook 200 OK</text></g><g clip-path="url(#c6)"><text x="46" y="280" font-size="16" font-weight="700" fill="#FBBF24">→</text><text x="72" y="280" font-size="16" fill="#D5E4F7" font-weight="600">loan.status = ACTIVE</text><text x="332" y="280" font-size="15" fill="#7F96B8">uptime 99.9%</text></g>
+<rect class="cur" x="46" y="294" width="10" height="18" fill="#5EEAD4"/>
+<rect x=".5" y=".5" width="999" height="327" rx="16" fill="none" stroke="#1E3A5F"/>
+</svg>

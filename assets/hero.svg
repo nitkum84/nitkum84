@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Nitin Kumar, FinTech backend and API engineer">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#030812"/><stop offset=".55" stop-color="#081B38"/><stop offset="1" stop-color="#04142B"/></linearGradient>
+<linearGradient id="nm" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5EEAD4"/><stop offset=".55" stop-color="#38BDF8"/><stop offset="1" stop-color="#818CF8"/></linearGradient>
+<linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#5EEAD4"/></linearGradient>
+<linearGradient id="ar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#38BDF8" stop-opacity=".32"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></linearGradient>
+<linearGradient id="scan" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5EEAD4" stop-opacity="0"/><stop offset=".5" stop-color="#5EEAD4" stop-opacity=".16"/><stop offset="1" stop-color="#5EEAD4" stop-opacity="0"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1E3A5F" stroke-width="1" opacity=".45"/></pattern>
+<filter id="glow" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="clip"><rect width="1200" height="400" rx="22"/></clipPath>
+</defs>
+<style>
+text{font-family:'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}
+.gridmove{animation:gm 8s linear infinite}
+@keyframes gm{from{transform:translateY(-40px)}to{transform:translateY(0)}}
+.rise{opacity:0;animation:rise .9s ease-out forwards}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+.draw{stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 7s ease-in-out infinite}
+@keyframes draw{0%{stroke-dashoffset:1400;opacity:1}50%,88%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.areaf{animation:areaf 7s ease-in-out infinite}
+@keyframes areaf{0%,20%{opacity:0}52%,88%{opacity:1}100%{opacity:0}}
+.dot{animation:dotp 7s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes dotp{0%,40%{opacity:0;transform:scale(.3)}55%{opacity:1;transform:scale(1.5)}65%,88%{opacity:1;transform:scale(1)}100%{opacity:0}}
+.float{animation:fl 5s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+.blink{animation:bl 2s ease-in-out infinite}
+@keyframes bl{0%,100%{opacity:1}50%{opacity:.3}}
+.scan{animation:sc 7s linear infinite}
+@keyframes sc{from{transform:translateX(-260px)}to{transform:translateX(1300px)}}
+.live{animation:lv 1.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes lv{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.9);opacity:.35}}
+.d1{animation-delay:.15s}.d2{animation-delay:.45s}.d3{animation-delay:.75s}.d4{animation-delay:1.05s}.d5{animation-delay:1.35s}
+</style>
+<g clip-path="url(#clip)">
+<rect width="1200" height="400" fill="url(#bg)"/>
+<rect y="-40" width="1200" height="480" fill="url(#grid)" class="gridmove"/>
+<circle cx="1000" cy="220" r="260" fill="#38BDF8" opacity=".07"/>
+<circle cx="140" cy="60" r="220" fill="#5EEAD4" opacity=".05"/>
+<path d="M600 320 L660 300 L720 312 L790 262 L850 274 L920 216 L980 230 L1050 172 L1110 184 L1175 140 L1175 400 L600 400 Z" fill="url(#ar)" class="areaf"/>
+<path d="M600 320 L660 300 L720 312 L790 262 L850 274 L920 216 L980 230 L1050 172 L1110 184 L1175 140" fill="none" stroke="url(#ln)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)" class="draw"/>
+<circle cx="600" cy="320" r="4.5" fill="#5EEAD4" class="dot" style="animation-delay:0.00s"/><circle cx="660" cy="300" r="4.5" fill="#5EEAD4" class="dot" style="animation-delay:0.12s"/><circle cx="720" cy="312" r="4.5" fill="#5EEAD4" class="dot" style="animation-delay:0.24s"/><circle cx="790" cy="262" r="4.5" fill="#5EEAD4" class="dot" style="animation-delay:0.36s"/><circle cx="850" cy="274" r="4.5" fill="#5EEAD4" class="dot" style="animation-delay:0.48s"/><circle cx="920" cy="216" r="4.5" fill="#5EEAD4" class="dot" style="animation-delay:0.60s"/><circle cx="980" cy="230" r="4.5" fill="#5EEAD4" class="dot" style="animation-delay:0.72s"/><circle cx="1050" cy="172" r="4.5" fill="#5EEAD4" class="dot" style="animation-delay:0.84s"/><circle cx="1110" cy="184" r="4.5" fill="#5EEAD4" class="dot" style="animation-delay:0.96s"/><circle cx="1175" cy="140" r="4.5" fill="#5EEAD4" class="dot" style="animation-delay:1.08s"/>
+<g class="float" style="animation-delay:0s"><rect x="640" y="36" width="166" height="34" rx="17" fill="#071A33" fill-opacity=".88" stroke="#5EEAD4" stroke-width="1.2"/><circle cx="658" cy="53" r="5" fill="#5EEAD4" class="blink"/><text x="671" y="58" font-size="13" font-weight="600" fill="#E2F2FF">KYC verified</text></g>
+<g class="float" style="animation-delay:1.2s"><rect x="850" y="72" width="206" height="34" rx="17" fill="#071A33" fill-opacity=".88" stroke="#38BDF8" stroke-width="1.2"/><circle cx="868" cy="89" r="5" fill="#38BDF8" class="blink"/><text x="881" y="94" font-size="13" font-weight="600" fill="#E2F2FF">Bank data fetched</text></g>
+<g class="float" style="animation-delay:2.1s"><rect x="690" y="350" width="214" height="34" rx="17" fill="#071A33" fill-opacity=".88" stroke="#818CF8" stroke-width="1.2"/><circle cx="708" cy="367" r="5" fill="#818CF8" class="blink"/><text x="721" y="372" font-size="13" font-weight="600" fill="#E2F2FF">eNACH mandate active</text></g>
+<g class="float" style="animation-delay:0.6s"><rect x="950" y="326" width="150" height="34" rx="17" fill="#071A33" fill-opacity=".88" stroke="#FBBF24" stroke-width="1.2"/><circle cx="968" cy="343" r="5" fill="#FBBF24" class="blink"/><text x="981" y="348" font-size="13" font-weight="600" fill="#E2F2FF">₹ Disbursed</text></g>
+<rect class="scan" y="0" width="260" height="400" fill="url(#scan)"/>
+<text x="70" y="118" font-size="14" font-weight="700" letter-spacing="4.5" fill="#5EEAD4" class="rise d1">FINTECH · BACKEND · API ENGINEERING</text>
+<text x="66" y="208" font-size="80" font-weight="800" letter-spacing="2" fill="url(#nm)" filter="url(#glow)" class="rise d2">NITIN KUMAR</text>
+<text x="70" y="256" font-size="24" font-weight="500" fill="#C7D7EE" class="rise d3">Senior Laravel Developer · API Integration Specialist</text>
+<text x="70" y="298" font-size="19" font-style="italic" fill="#7DD3FC" class="rise d4">Building the backend behind real-money transactions.</text>
+<circle cx="78" cy="347" r="6" fill="#22C55E" class="live"/><circle cx="78" cy="347" r="6" fill="#22C55E"/>
+<text x="96" y="352" font-size="14" font-weight="600" letter-spacing="1.2" fill="#9FB3CF" class="rise d5">PRODUCTION · 99.9% UPTIME · 100,000+ USERS</text>
+</g>
+<rect x=".5" y=".5" width="1199" height="399" rx="22" fill="none" stroke="#1E3A5F"/>
+</svg>
